@@ -1,0 +1,23 @@
+.sitenav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 8.9rem;
+    padding-bottom: 6.4rem;
+}
+
+.sitenav__logo {
+}
+
+.sitenav__items {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+}
+.sitenav__item {
+}
+.sitenav__link {
+
+}

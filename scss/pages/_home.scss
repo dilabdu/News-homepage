@@ -1,4 +1,44 @@
-.box{
-    display: grid;
-    place-items: center;
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  gap: 3.2rem;
+}
+
+.hero__future {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__future__img {
+  width: 100%;
+  max-width: 730px;
+}
+.hero__future__content {
+  display: flex;
+  flex-direction: row;
+}
+.hero__future__title {
+}
+.hero__text {
+}
+.hero__text__description {
+}
+.hero__btn {
+}
+.btn {
+}
+.hero__new {
+}
+.hero__new__title {
+}
+.hero__new__content {
+}
+.new__content__title {
+}
+.new__content__description {
 }
