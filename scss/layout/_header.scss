@@ -1,23 +1,35 @@
 .sitenav {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    padding-top: 8.9rem;
-    padding-bottom: 6.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8.9rem;
+  padding-bottom: 6.4rem;
 }
 
 .sitenav__logo {
 }
 
 .sitenav__items {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+}
+@media only screen and (max-width: 768px) {
+  .sitenav__items {
+    display: none;
+    content: "";
+  }
 }
 .sitenav__item {
 }
 .sitenav__link {
+  font-weight: $fw-regular;
+  line-height: $lh-relaxed;
+  color: $color-dark-gray;
+  font-family: $ff-sans;
+}
 
+.sitenav__link:hover {
+  color: $color-orange;
 }
